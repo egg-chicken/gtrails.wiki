@@ -1,5 +1,5 @@
 # Welcome to the gtrails wiki!
-## Live Link: 
+## Live Link: https://gtrails.onrender.com/
 
 * [Backend API Documentation](https://github.com/egg-chicken/gtrails/wiki/Backend-API-Documentation)
 * [DB Schema](https://github.com/egg-chicken/gtrails/wiki/DB-Schema)
