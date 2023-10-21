@@ -233,16 +233,16 @@ user's information.
     }
     ```
 
-## SPOTS
+## Locations
 
-### Get all Spots
+### Get all Locations
 
-Returns all the spots.
+Returns all the locations.
 
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /spots
+  * URL: /locations
   * Body: none
 
 * Successful Response
@@ -253,11 +253,10 @@ Returns all the spots.
 
     ```json
     {
-      "Spots": [
+      "Locations": [
         {
           "id": 1,
-          "ownerId": 1,
-          "activityId": 1,
+          "userId": 1,
           "address": "123 Disney Lane",
           "city": "Salem",
           "state": "Oregon",
@@ -266,26 +265,27 @@ Returns all the spots.
           "lng": -122.4730327,
           "name": "Silver Falls State Park",
           "description": "Place where web developers are created",
+          "difficulty": "moderate"
           "length": 10.5,
           "elevGain": 400,
           "routeType": "loop",
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36",
           "avgRating": 4.5,
           "image": "image url"
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
         }
       ]
     }
     ```
 
-### Get all Spots owned by the Current User
+### Get all Locations owned by the Current User
 
-Returns all the spots owned (created) by the current user.
+Returns all the locations owned (created) by the current user.
 
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /spots/current
+  * URL: /locations/current
   * Body: none
 
 * Successful Response
@@ -296,10 +296,10 @@ Returns all the spots owned (created) by the current user.
 
     ```json
     {
-      "Spots": [
+      "Locations": [
         {
           "id": 1,
-          "ownerId": 1,
+          "userId": 1,
           "address": "123 Disney Lane",
           "city": "San Francisco",
           "state": "California",
@@ -308,14 +308,14 @@ Returns all the spots owned (created) by the current user.
           "lng": -122.4730327,
           "name": "App Academy",
           "description": "Place where web developers are created",
+          "difficulty": "moderate",
           "length": 10.5,
           "elevGain": 400,
           "routeType": "loop",
-          "price": 123,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36",
           "avgRating": 4.5,
           "image": "image url"
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
         }
       ]
     }
